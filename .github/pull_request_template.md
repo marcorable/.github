@@ -17,9 +17,15 @@ Type: [Feature] [Fix] [Refactoring] [Chore] 등 주된 커밋 type 기준
 
 Closes #
 
-<!-- stacked PR의 중간 PR이면 Closes 대신 Part of # 를 쓰고, 마지막 PR에서만 이슈를 닫는다 -->
+<!--
+stacked PR의 중간 PR이면 Closes 대신 Part of # 를 쓰고, 마지막 PR에서만 이슈를 닫는다.
+연결할 GitHub 이슈가 없으면 Closes 줄을 지우고 대신 링크를 적는다.
+stacked PR이면 연결된 PR(Part of #), 그 밖에는 Linear 이슈 링크.
+-->
 
 ## 변경
+
+<!-- 파일 목록이 아니라 동작·구조 단위로 적는다. 무엇이 어떻게 달라졌는지 한 줄에 하나씩 -->
 
 -
 
